@@ -1,0 +1,29 @@
+:root{ --bg:#f6f7fb; --card:#fff; --primary:#0066cc; --accent:#7c5cff; --danger:#e53935 }
+body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;padding:0;color:#111}
+.app-root{max-width:980px;margin:28px auto;padding:22px}
+/* Ensure RTL layout */
+.app-root[dir="rtl"]{direction:rtl}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header h1{margin:0;font-size:20px}
+.tabs{display:flex;gap:8px}
+.tabs button{padding:8px 12px;border-radius:10px;border:1px solid #eee;background:linear-gradient(180deg,#fff,#fbfdff);cursor:pointer}
+.tabs button.active{background:linear-gradient(180deg,var(--primary),#005bb5);color:#fff;border-color:transparent;box-shadow:0 6px 18px rgba(0,102,204,0.15)}
+main{margin-top:18px}
+.entity-root{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 8px 30px rgba(15,23,42,0.06)}
+.entity-form{display:flex;flex-direction:column;gap:10px;margin-bottom:16px}
+.entity-form input,.entity-form textarea{padding:10px;border:1px solid #eef2f7;border-radius:10px;background:#fff}
+.entity-form button{padding:10px 12px;border-radius:10px;border:none;background:var(--primary);color:#fff;cursor:pointer;box-shadow:0 8px 20px rgba(6,102,204,0.12)}
+.error{color:var(--danger);margin-bottom:8px}
+.muted{color:#666}
+.list{display:flex;flex-direction:column;gap:12px}
+.list-item{display:flex;justify-content:space-between;align-items:flex-start;padding:12px;border-radius:12px;border:1px solid #f0f3f7;background:linear-gradient(180deg,#ffffff,#fbfdff)}
+.list-item .meta{max-width:70%}
+.list-item .desc{color:#555;margin-top:8px}
+.list-item .link{color:var(--accent);margin-top:8px;font-size:13px}
+.actions{display:flex;gap:8px}
+.actions button{padding:8px 12px;border-radius:10px;border:1px solid #eee;background:#fff;cursor:pointer}
+.actions button.danger{border-color:var(--danger);color:var(--danger)}
+.thumb{width:72px;height:72px;border-radius:10px;object-fit:cover;margin-inline-start:12px}
+.preview{width:100px;height:80px;object-fit:cover;border-radius:8px;margin-top:6px}
+.file-label{font-size:13px;color:#333;display:inline-flex;flex-direction:column;gap:6px}
+footer{margin-top:18px;text-align:center;color:#666}
