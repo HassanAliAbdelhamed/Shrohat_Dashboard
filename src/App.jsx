@@ -7,7 +7,7 @@ export default function App() {
   return (
     <div className="app-root" dir="rtl">
       <header>
-        <h1>Khamsat Dashboard</h1>
+        <h1>شروحات</h1>
         <div className="tabs">
           <button className={tab === 'Apps' ? 'active' : ''} onClick={() => setTab('Apps')}>التطبيقات</button>
           <button className={tab === 'Websites' ? 'active' : ''} onClick={() => setTab('Websites')}>المواقع</button>
